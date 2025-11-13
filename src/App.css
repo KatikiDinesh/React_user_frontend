@@ -1,0 +1,439 @@
+/* ==================== GLOBAL ==================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f6f7fb;
+  color: #333;
+  overflow-x: hidden;
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* ==================== REUSABLE BUTTON ==================== */
+button {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.25s ease;
+}
+
+button:hover {
+  background-color: #0059d1;
+  transform: scale(1.03);
+}
+
+/* ==================== HOME — FIRMS ==================== */
+.firm-list-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.firm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.firm-card {
+  background: white;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  width: 100%;
+}
+
+.firm-card:hover {
+  transform: scale(1.05);
+}
+
+.firm-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.offer-label {
+  background: #db1f44;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+
+/* ==================== NAVBAR ==================== */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  padding: 12px 20px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.nav-search {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nav-search input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  width: 260px;
+}
+
+.nav-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #1a73e8;
+  font-size: 18px;
+  font-weight: 500;
+  margin-right: 14px;
+}
+
+.nav-btn {
+  background-color: #ff5252;
+  color: white;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.cart-link {
+  margin-top: 4px;
+  font-size: 18px;
+  text-decoration: none;
+  color: #1a73e8;
+  font-weight: 600;
+}
+
+
+/* ==================== CATEGORY ==================== */
+.category-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 10px;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  background: #fff;
+  padding: 14px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+  transition: 0.2s;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+  background: #1a73e8;
+  color: #fff;
+}
+
+/* ==================== PRODUCT LISTING ==================== */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 22px;
+  padding: 20px;
+}
+
+.menu-card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  padding: 12px;
+  text-align: center;
+  transition: 0.25s ease;
+}
+
+.menu-card:hover {
+  transform: scale(1.04);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+
+.menu-img {
+  width: 80%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.menu-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 8px 0;
+  color: #222;
+}
+
+.menu-desc {
+  font-size: 14px;
+  color: #555;
+  margin: 6px 0 10px;
+  min-height: 40px;
+}
+
+.menu-price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a73e8;
+  margin-bottom: 10px;
+}
+
+.menu-btn {
+  background: #1a73e8;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.25s ease;
+}
+
+.menu-btn:hover {
+  background: #0059d1;
+  transform: scale(1.04);
+}
+
+
+/* VEG / NON VEG MARKER */
+.veg,
+.nonveg {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.veg {
+  border: 2px solid green;
+}
+
+.nonveg {
+  border: 2px solid red;
+}
+
+.badge {
+  display: inline-block;
+  background: #e63946;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* ==================== CART ==================== */
+.cartPage {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.cartCard {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #fff;
+  margin: 10px 0;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+  width: 100%;
+}
+
+.cartImg {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.checkoutBtn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background: #1dbf73;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+
+/* ==================== FLOATING CART ==================== */
+.floating-cart {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 500px;
+  background: #1a73e8;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+  z-index: 200;
+}
+
+.floating-cart button {
+  background: #fff;
+  color: #1a73e8;
+  border: none;
+  padding: 6px 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+/* ==================== ORDER STATUS FLOAT BOX ==================== */
+.order-status-box {
+  position: fixed;
+  right: 20px;
+  bottom: 90px; /* 👈 moved up a bit to not overlap with FloatingCart */
+  width: 300px;
+  padding: 18px 20px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  border-left: 6px solid #1a73e8;
+  z-index: 9999;
+  animation: popIn 0.3s ease-out;
+  transition: all 0.3s ease-in-out;
+}
+
+@keyframes popIn {
+  from {
+    transform: translateY(25px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.order-status-box h3 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a73e8;
+}
+
+/* Progress Dots */
+.order-progress {
+  margin: 12px 0;
+}
+
+.status-dot {
+  padding: 8px 10px;
+  margin: 6px 0;
+  border-radius: 6px;
+  background: #f3f3f3;
+  font-size: 14px;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s ease-in-out;
+}
+
+.status-dot.active {
+  background: #1a73e8;
+  color: #fff;
+  font-weight: 600;
+  transform: scale(1.02);
+}
+
+/* Items list */
+.order-status-box ul {
+  padding-left: 18px;
+  margin: 10px 0;
+}
+
+.order-status-box li {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+/* Optional Close Button (for UX) */
+.order-status-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  color: #666;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.order-status-close:hover {
+  color: #1a73e8;
+}
